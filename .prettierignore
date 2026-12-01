@@ -1,0 +1,7 @@
+.next
+coverage
+node_modules
+opencode.json
+pnpm-lock.yaml
+next-env.d.ts
+src/shared/components/ui
